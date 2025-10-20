@@ -1,0 +1,65 @@
+{
+  "id": "4585546",
+  "name": "图标",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "40577797",
+      "name": "angle-right",
+      "font_class": "angle-right",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "40577799",
+      "name": "angle-left",
+      "font_class": "angle-left",
+      "unicode": "e606",
+      "unicode_decimal": 58886
+    },
+    {
+      "icon_id": "4439824",
+      "name": "视频，影视",
+      "font_class": "shipinyingshi",
+      "unicode": "e671",
+      "unicode_decimal": 58993
+    },
+    {
+      "icon_id": "28888235",
+      "name": "star-line",
+      "font_class": "star-line",
+      "unicode": "e604",
+      "unicode_decimal": 58884
+    },
+    {
+      "icon_id": "28888241",
+      "name": "search-line",
+      "font_class": "search-line",
+      "unicode": "e605",
+      "unicode_decimal": 58885
+    },
+    {
+      "icon_id": "28908652",
+      "name": "time-line",
+      "font_class": "time-line",
+      "unicode": "e609",
+      "unicode_decimal": 58889
+    },
+    {
+      "icon_id": "29208698",
+      "name": "message",
+      "font_class": "message",
+      "unicode": "e610",
+      "unicode_decimal": 58896
+    },
+    {
+      "icon_id": "39628347",
+      "name": "line_people_人用户05",
+      "font_class": "line_people_renyonghu05",
+      "unicode": "e972",
+      "unicode_decimal": 59762
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 4585546 */
+  src: url('iconfont.woff2?t=1718427498045') format('woff2'),
+       url('iconfont.woff?t=1718427498045') format('woff'),
+       url('iconfont.ttf?t=1718427498045') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-angle-right:before {
+  content: "\e603";
+}
+
+.icon-angle-left:before {
+  content: "\e606";
+}
+
+.icon-shipinyingshi:before {
+  content: "\e671";
+}
+
+.icon-star-line:before {
+  content: "\e604";
+}
+
+.icon-search-line:before {
+  content: "\e605";
+}
+
+.icon-time-line:before {
+  content: "\e609";
+}
+
+.icon-message:before {
+  content: "\e610";
+}
+
+.icon-line_people_renyonghu05:before {
+  content: "\e972";
+}
+

@@ -1,0 +1,295 @@
+.top {
+	width: 1000px;
+	height: 50px;
+}
+
+.lg .icon-shipinyingshi{
+	padding-top: 20px;
+	float: right;
+	font-size: 25px;
+	padding-right: 30px;
+}
+.lg .icon-time-line{
+	padding-top: 20px;
+	float: right;
+	font-size: 25px;
+	padding-right: 30px;
+}
+.lg .icon-message{
+	padding-top: 20px;
+	float: right;
+	font-size: 25px;
+	padding-right: 30px;
+}
+.lg .icon-line_people_renyonghu05{
+	padding-top: 20px;
+	float: right;
+	font-size: 25px;
+	padding-right: 30px;
+}
+.lg .icon-star-line{
+	padding-top: 20px;
+	float: right;
+	font-size: 25px;
+	padding-right: 30px;
+}
+a {
+	color: #222;
+	text-decoration: none;
+}
+.lg a:hover {
+	color: #ee3350;
+}
+ul,
+ol {
+	list-style: none;
+}
+.a{
+	margin:0 auto;
+}
+.c{
+	width: 1000px;
+	height: 38px;
+	background-color: antiquewhite;
+}
+.a li{
+		display:inline-block;
+		float:left;
+		width: 100px;
+		height:38px;
+		padding-right: 5px;
+		color:#000;
+		font-size:28px;
+}
+.c a:hover{
+	color: darkorange;
+}
+.i{
+	margin-top: 10px;
+}
+.a a:hover{
+	color: cornflowerblue;
+}
+			
+			
+			
+			.wrap{
+				position:relative;
+				width:1000px;
+				height: 382px;
+				margin:25px auto;
+				overflow: hidden;
+							
+			}
+			.wrap ul{
+				position: absolute;
+				left: 15px;
+				right: 60px;
+				top: 0;
+			}
+			.wrap ul li{
+				height: 382px;
+			}
+			#pic img{
+				width: 100%;
+				height: 100%;
+			}
+			#banner-dots{
+				position: absolute;
+				right: 100px;
+				bottom:20px;
+			}
+			#banner-dots span{				
+				float: left;
+				width:8px;
+				height: 8px;
+				border-radius: 4px;
+				margin-left: 8px;
+				background-color: rgba(255, 255, 255, 0.75);
+				cursor: pointer;				
+			}
+			#banner-dots span.active{
+				width: 20px;
+			}
+			.banner-anchor{
+				position: absolute;
+				top: 50%;
+				transform: translateY(-50%);
+				/* margin-top: -24px; */
+				width: 48px;
+				height: 48px;
+				line-height: 48px;
+				text-align: center;
+				background-color: rgba(28, 31, 33, 0.1);
+				border-radius: 50%;
+				font-size:40px;
+				color:white;
+			}
+			.wrap a:hover{
+				color: black;
+			}
+			#prev{
+				left:0px;
+				
+			}
+			#next{
+				right:5px;
+			}
+			
+			
+			
+			
+			.center{
+				width: 1000px;
+				height: 280px;
+				margin: 0 auto;
+				background-color: beige;
+			}
+			.v{
+				float: left;
+				background-color: #000;
+				width: 480px;
+				height: 280px;
+				border: 1px solid black;
+			}
+			.t{
+				width: 480px;
+				height: 30px;
+				background-color:seashell;
+			}
+			video{
+				width: 480px;
+				height: 250px;
+			}
+			.t span{
+				float: left;
+				font-size: 25px;
+				margin-left: 5px;
+				font-family: monospace;
+			}
+			.t a{
+				color:gray;
+				float: right;
+				margin-top: 5px;
+				font-size: 20px;
+			}
+			.t a:hover{
+				color:skyblue;
+			}
+			.js-path-tab li{
+					display:inline-block;
+					float:left;
+					width: 110px;
+					height:38px;
+					font-size:20px;
+					margin-top: 5px;
+					text-align: center;
+					padding-left: 10px;
+					color: #545c63;
+			}
+			.types-title li.curr {
+				color: darksalmon;
+				border-bottom: 1px solid darksalmon;
+				box-sizing: border-box;
+			}
+			.types-title .more {
+				margin-top: 5px;
+				font-size: 15px;
+				margin-right: 15px;
+				float: right;
+				color: #545c63;
+			}
+			.home a:hover{
+				color:salmon;
+			}
+			.box1{
+				position: relative;
+				text-align: center;
+				float: left;
+				padding-top: 25px;
+				padding-left: 50px;
+				padding-right: 10px;
+				width: 110px;
+				height:160px;
+				
+			}
+			.hide {
+				display: none
+			}
+			
+			
+			.home-main{
+				padding-top: 15px;
+				box-sizing: border-box;
+				width: 1000px;
+				height:280px ;
+				background-color: aliceblue;
+				margin: 0 auto;
+				
+			}
+			.box-hd h3{
+				float: left;
+				padding-left: 15px;
+				margin-right:700px;
+				
+			}
+			.swiper-wrapper li{
+				float: left;
+				width: 120px;
+				height: 180px;
+				margin-right: 88px;
+				margin-left: -40px;
+				text-align: center;
+			}
+			.title{
+				margin-top: 0px;
+			}
+			.box-bd {
+				position: relative;
+			}
+			.flashsale-list {
+				position: absolute;
+				top: 0;
+				left: 0px;	
+				width:3500px;	
+			}
+			.flashsale-wrap {
+				position: relative;	
+				width: 1000px;
+				height:240px;	
+				overflow:hidden;
+			}
+			
+			
+			
+			
+			.footer {
+				width: 1000px;
+				margin: 0 auto;
+				background-color: lavender;
+				clear: both;
+				padding-bottom: 25px;
+			}
+			
+			.footer .btn {
+				margin: 0px auto;
+				width: 906px;
+				text-align: left;
+				padding-left: 94px;
+			}
+			
+			.footer .btn a {
+				color: #fff;
+				text-decoration: none;
+				font-family: Arial, Helvetica, sans-serif;
+				font-size: 20px;
+				letter-spacing: 1px;
+			}
+			
+			.footer_con p {
+				line-height: 22px;
+				text-align: center;
+				color:cornflowerblue;
+				font-family: "微软雅黑";
+			}
+			
